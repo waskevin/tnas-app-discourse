@@ -1,0 +1,12 @@
+{
+  "name": "Discourse",
+  "source": "https://www.discourse.org/",
+  "docker_image": "discourse/discourse:2026.7.6",
+  "version": "2026.7.6",
+  "repository": "https://github.com/waskevin/tnas-app-discourse",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "submission_status": "not_submitted"
+}

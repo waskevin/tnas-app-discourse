@@ -1,0 +1,6 @@
+services:
+  discourse:
+    image: discourse/discourse:2026.7.6
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
